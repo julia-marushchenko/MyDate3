@@ -45,7 +45,11 @@ public class Main {
         boolean isBefore = date2.before(date);
 
         // Printing result to console.
-        System.out.println(isBefore);
+        if (isBefore) {
+
+            System.out.println("date2 14.03.2026 is before current date.");
+
+        }
 
     }
 }
